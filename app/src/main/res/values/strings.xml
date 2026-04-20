@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">scheduling</string>
+    <string name="title_water_reminder">Nhắc uống nước</string>
+    <string name="label_reminder_name">Tên nhắc nhở</string>
+    <string name="hint_reminder_name">Ví dụ: Uống nước buổi chiều</string>
+    <string name="label_interval_minutes">Chu kỳ nhắc (phút, tối thiểu 15)</string>
+    <string name="hint_interval_minutes">Ví dụ: 60</string>
+    <string name="action_add_reminder">Thêm nhắc nhở</string>
+    <string name="action_delete_reminder">Xoá</string>
+    <string name="reminder_interval_info">Chu kỳ: %1$d phút</string>
+    <string name="status_reminder_scheduled">Đã thêm nhắc nhở "%1$s" mỗi %2$d phút.</string>
+    <string name="status_reminder_deleted">Đã xoá nhắc nhở "%1$s".</string>
+    <string name="status_invalid_interval">Vui lòng nhập số phút hợp lệ (>= 15).</string>
+    <string name="status_invalid_name">Vui lòng nhập tên nhắc nhở.</string>
+    <string name="status_permission_denied">Chưa có quyền thông báo nên không thể bật nhắc.</string>
+    <string name="notif_channel_name">Nhắc uống nước</string>
+    <string name="notif_channel_description">Thông báo định kỳ nhắc bạn uống nước</string>
+    <string name="notif_title">Đến giờ uống nước</string>
+    <string name="notif_content">Uống một ly nước để cơ thể đủ nước nhé.</string>
+</resources>
